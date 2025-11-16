@@ -4,7 +4,7 @@ import mysql.connector
 dataBase = mysql.connector.connect(
     host="localhost",
     user="root",
-    passwd="Super7898$$#",
+    passwd="Sheck1983$",
     database="serviceDB"
 )
 try:
